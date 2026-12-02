@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 13:51",
+ "generated": "2026-12-01 22:46",
  "source": "ctp-data/SOT_Link_Inventory.xlsx",
  "links": {
   "all.all-pages.header-navigation-site-switcher.capital-budget-hub-site": "https://abalhamdan.github.io/MDOT_Hub/",
@@ -75,7 +75,6 @@
   "state-report-o.maryland-transportation.state-report-tso-pages-base-url.mdot-secretarys-office-program-pages": "https://www.mdot.maryland.gov/tso/pages/Index.aspx",
   "all.homepage.footer-ctp-resources.ctp-process-fact-sheet": "https://www.mdot.maryland.gov/OPCP/MDOT_CTP_Factsheet.pdf",
   "priority-lette.priority-letter-portal-h.priority-letter-guidance-resource-card.one-stop-registration-instructions": "https://www.mdot.maryland.gov/OPCP/Priority_Letters/Maryland_OneStop_Portal_New_User_Instructions_FY26.pdf",
-  "project-priori.project-prioritization.project-prioritization-technical-guide-c.project-prioritization-technical-guide": "https://mdot.maryland.gov/OPCP/MDOTPrioritization_DraftTechnicalGuide_2025.07.21.pdf",
   "state-report-o.attainment-report.2026-attainment-report-full-report-link.full-report": "https://www.mdot.maryland.gov/OPCP/AR/ARReport_2025.pdf",
   "state-report-o.attainment-report.2026-attainment-report.annual-attainment-report-advisory-committee-arac-f": "https://www.mdot.maryland.gov/OPCP/AR/MDOT_ARAC_Final_Summary_Report_2023_ADA2026.pdf",
   "state-report-o.attainment-report.explore-the-report-by-goal.enhance-safety-and-security-pdf": "https://www.mdot.maryland.gov/OPCP/AR/AR_2026_ADA_RegRes_Goal1.pdf",
