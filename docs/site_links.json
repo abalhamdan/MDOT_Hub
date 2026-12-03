@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 09:32",
+ "generated": "2026-12-03 13:06",
  "source": "ctp-data/SOT_Link_Inventory.xlsx",
  "links": {
   "all.all-pages.header-navigation-site-switcher.capital-budget-hub-site": "https://abalhamdan.github.io/MDOT_Hub/",
@@ -11,7 +11,6 @@
   "all.homepage.capital-budget-hub-site-cards-switcher.prioritization-site-home": "https://abalhamdan.github.io/Prioritization/",
   "all.homepage.capital-budget-hub-documents-hosted-temp.hub-documents-folder-base-url": "https://abalhamdan.github.io/MDOT_Hub/docs/",
   "all.homepage.capital-budget-hub-stip-card-open-mdot-s.stip-statewide-transportation-improvement-program": "https://abalhamdan.github.io/MDOT_Hub/docs/STIP.pdf",
-  "all.homepage.capital-budget-hub-stip-card-open-stip-a.stip-amendments-pdf": "https://abalhamdan.github.io/MDOT_Hub/docs/STIP_Amendments.pdf",
   "prioritization.prioritization-studies.prioritization-studies-program-flow-char.prioritization-studies-program-flow-chart-pdf": "https://abalhamdan.github.io/Prioritization/docs/MDOT_PSP_Flow_Chart_V1.pdf",
   "project-priori.project-prioritization.project-prioritization-document-card-ope.project-prioritization-technical-guide-draft-docx": "https://abalhamdan.github.io/Prioritization/docs/MDOT_Prioritization_Draft_Technical_Guide_2026.11.04.docx",
   "project-priori.project-prioritization.project-prioritization-document-card-ope.project-prioritization-process-flow-chart-pdf": "https://abalhamdan.github.io/Prioritization/docs/MDOT_Project_Prioritization_Process_Flow_Chart_V1.pdf",
@@ -73,6 +72,7 @@
   "state-report-o.maryland-transportation.archived-appendices.attainment-report-advisory-committee": "https://www.mdot.maryland.gov/tso/pages/Index.aspx?PageId=158",
   "state-report-o.maryland-transportation.page-body-view-the-official-page-on-mdot.official-mtp-page-on-mdot-maryland-gov": "https://www.mdot.maryland.gov/tso/pages/Index.aspx?PageId=22",
   "state-report-o.maryland-transportation.state-report-tso-pages-base-url.mdot-secretarys-office-program-pages": "https://www.mdot.maryland.gov/tso/pages/Index.aspx",
+  "all.homepage.capital-budget-hub-stip-card-open-stip-a.stip-amendments-pdf": "https://www.mdot.maryland.gov/tso/pages/Index.aspx?PageId=117",
   "all.homepage.footer-ctp-resources.ctp-process-fact-sheet": "https://www.mdot.maryland.gov/OPCP/MDOT_CTP_Factsheet.pdf",
   "priority-lette.priority-letter-portal-h.priority-letter-guidance-resource-card.one-stop-registration-instructions": "https://www.mdot.maryland.gov/OPCP/Priority_Letters/Maryland_OneStop_Portal_New_User_Instructions_FY26.pdf",
   "state-report-o.attainment-report.2026-attainment-report-full-report-link.full-report": "https://www.mdot.maryland.gov/OPCP/AR/ARReport_2025.pdf",
